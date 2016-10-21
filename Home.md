@@ -1,3 +1,4 @@
+1. Everything starts at sys/sys_main.c/main
 1. dedicated is server mode
 1. In client mode run VMs: cgame, q3_ui and server mode VM: game
 1. paks loaded in descending order. Means updates come with bigger numbers.

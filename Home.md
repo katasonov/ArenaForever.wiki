@@ -6,3 +6,4 @@
 1. mods are cgame or game projects of client and server side. Ui too.  
 1. mods could be in 3 forms: dll, qvm (asm) or "quake asm" (interpreded).
 1. Q3 file system searches files in pak files first (order see 3).
+1. Standalone mode used for custom games.

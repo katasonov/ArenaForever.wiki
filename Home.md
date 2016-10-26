@@ -8,3 +8,4 @@
 1. Q3 file system searches files in pak files first (order see 3).
 1. Standalone mode used for custom games.
 1. Start game with +set sv_pure 0 to prevent pk3 files verification.
+1. To work with md3 models use http://www.misfitcode.com/misfitmodel3d

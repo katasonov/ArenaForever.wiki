@@ -11,3 +11,4 @@
 1. To work with md3 models use http://www.misfitcode.com/misfitmodel3d
 1. MD3 - http://www.mralligator.com/q3/
 1. Blender with MD3 https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Import-Export/MD3, http://download.blender.org/release/Blender2.69/
+1. Forum on ioquake and q3: http://discourse.ioquake.org/

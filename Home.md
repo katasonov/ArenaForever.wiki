@@ -9,3 +9,5 @@
 1. Standalone mode used for custom games.
 1. Start game with +set sv_pure 0 to prevent pk3 files verification.
 1. To work with md3 models use http://www.misfitcode.com/misfitmodel3d
+1. MD3 - http://www.mralligator.com/q3/
+1. Blender with MD3 https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Import-Export/MD3, http://download.blender.org/release/Blender2.69/

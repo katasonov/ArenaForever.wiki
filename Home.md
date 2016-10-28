@@ -13,3 +13,4 @@
 1. Blender with MD3 https://wiki.blender.org/index.php/Extensions:2.6/Py/Scripts/Import-Export/MD3, http://download.blender.org/release/Blender2.69/
 1. Blander trainings http://gryllus.net/Blender/3D.html
 1. Forum on ioquake and q3: http://discourse.ioquake.org/
+1. Blender with Quake maps http://www.katsbits.com/tutorials/idtech/exporting-models-as-bsp-maps.php

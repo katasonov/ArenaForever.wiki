@@ -16,4 +16,5 @@
 1. Blender with Quake maps http://www.katsbits.com/tutorials/idtech/exporting-models-as-bsp-maps.php
 1. Start server args: +set dedicated 2 +set sv_allowDownload 1 +set sv_dlURL "" +set com_hunkmegs 64 "$@" +set r_fullscreen 0 +set sv_pure 0
 1. Start client args: +set r_fullscreen 0 +set r_mode 3 +set sv_pure 0
+1. DEDICATED preprocessor definition defines server without renderer.
 

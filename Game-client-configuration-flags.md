@@ -1,0 +1,11 @@
+cl_nodelta         0
+cl_debugMove       0
+cl_anonymous       0
+cl_noprint         0
+cl_motd            1
+cl_motd            1
+cl_motd            1
+cl_motd            1
+cl_motd            1
+cl_motd            1
+cl_motd            1

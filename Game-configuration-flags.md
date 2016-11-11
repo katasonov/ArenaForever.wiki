@@ -145,6 +145,10 @@
 <tr><td>net_enabled</td><td>1</td><td>TODO:</td></tr>
 <tr><td>net_enabled</td><td>3</td><td>TODO:</td></tr>
 <tr><td>net_mcast6iface</td><td>0</td><td>TODO:</td></tr>
+<tr><td>net_port</td><td>27960</td><td>TODO:</td></tr>
+<tr><td>net_port6</td><td>27960</td><td>TODO:</td></tr>
+<tr><td>net_ip</td><td>0.0.0.0</td><td>TODO:</td></tr>
+<tr><td>net_ip6</td><td>::</td><td>TODO:</td></tr>
 <tr><td>net_socksEnabled</td><td>0</td><td>TODO:</td></tr>
 <tr><td>net_socksPort</td><td>1080</td><td>TODO:</td></tr>
 <tr><td>r_allowExtensions</td><td>1</td><td>TODO:</td></tr>

@@ -14,7 +14,7 @@
 1. Blander trainings http://gryllus.net/Blender/3D.html
 1. Forum on ioquake and q3: http://discourse.ioquake.org/
 1. Blender with Quake maps http://www.katsbits.com/tutorials/idtech/exporting-models-as-bsp-maps.php
-1. Start server args: +set dedicated 2 +set sv_allowDownload 1 +set sv_dlURL "" +set com_hunkmegs 64 "$@" +set r_fullscreen 0 +set sv_pure 0 +set sv_loadmap q3dm17
+1. Start server args: +set dedicated 2 +set sv_allowDownload 1 +set sv_dlURL "" +set com_hunkmegs 64 "$@" +set r_fullscreen 0 +set sv_pure 0 +set sv_loadmap q3dm17 +set net_port 27000
 1. Start client args: +set r_fullscreen 0 +set sv_pure 0 +set r_mode 6 +set cg_drawFPS 1
 1. DEDICATED preprocessor definition defines server without renderer.
 

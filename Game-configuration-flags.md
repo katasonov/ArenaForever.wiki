@@ -151,6 +151,7 @@
 <tr><td>net_ip6</td><td>::</td><td>TODO:</td></tr>
 <tr><td>net_socksEnabled</td><td>0</td><td>TODO:</td></tr>
 <tr><td>net_socksPort</td><td>1080</td><td>TODO:</td></tr>
+<tr><td>net_socksServer</td><td>""</td><td>TODO:</td></tr>
 <tr><td>r_allowExtensions</td><td>1</td><td>TODO:</td></tr>
 <tr><td>r_allowResize</td><td>0</td><td>TODO:</td></tr>
 <tr><td>r_allowSoftwareGL</td><td>0</td><td>TODO:</td></tr>

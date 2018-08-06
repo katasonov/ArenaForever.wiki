@@ -1,0 +1,1 @@
+1. No DLLs, Static Linkage preferred to simplify project structure.

@@ -17,7 +17,6 @@
 1. Start server args: +set dedicated 2 +set sv_allowDownload 1 +set sv_dlURL "" +set com_hunkmegs 64 "$@" +set r_fullscreen 0 +set sv_pure 0 +set sv_loadmap oa_bases3 +set net_port 27001 +set net_ip "XXX.XXX.XXX.XXX"
 1. Start client args: +set r_fullscreen 0 +set sv_pure 0 +set r_mode 6 +set cg_drawFPS 1 +set net_remote_ip "XXX.XXX.XXX.XXX" +set net_remote_port 27001
 1. Start Server in Linux as Deamon: nohup ./server +set dedicated 2 +set sv_allowDownload 1 +set sv_dlURL "" +se
-t com_hunkmegs 64 "$@" +set r_fullscreen 0 +set sv_pure 0 +set sv_loadmap oa_bases3 +set net_port 27001 +set net_ip "21
-2.237.50.11" &> server.out&
+t com_hunkmegs 64 "$@" +set r_fullscreen 0 +set sv_pure 0 +set sv_loadmap oa_bases3 +set net_port 27001 +set net_ip "212.237.50.11" &> server.out&
 1. DEDICATED preprocessor definition defines server without renderer.
 
